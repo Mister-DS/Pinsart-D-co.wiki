@@ -37,8 +37,7 @@ Concevoir une application web permettant :
 | [EPIC 4 — Planification et exécution des travaux](https://github.com/Mister-DS/Pinsart-D-co/wiki/Planification-&-Ex%C3%A9cution-des-travaux) | Calendrier, suivi de mission |
 | [EPIC 5 — Historique et notation](https://github.com/Mister-DS/Pinsart-D-co/wiki/Historique-et-notation) | Feedback client, historique |
 | [EPIC 6 — Espace administrateur](https://github.com/Mister-DS/Pinsart-D-co/wiki/Administration-&-Gestion-du-site) | Modération, gestion des utilisateurs |
-| [Architecture technique](./Architecture-technique) | Stack, schémas, outils utilisés |
-| [Roadmap & backlog](./Roadmap) | Avancement, US restantes |
+| [Architecture technique](https://github.com/Mister-DS/Pinsart-D-co/wiki/Technologie-Utilis%C3%A9e) | Stack, schémas, outils utilisés |
 
 ---
 
