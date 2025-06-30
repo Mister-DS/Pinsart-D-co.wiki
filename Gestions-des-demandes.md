@@ -1,50 +1,73 @@
 # EPIC 2 — Gestion des demandes
 
-## Objectif
-Permettre aux clients de soumettre des demandes de travaux, et aux employés de les recevoir, traiter, accepter ou refuser. Ce processus doit être fluide, clair et sécurisé.
-
-## User Stories à développer
-
-### 1. Création d'une demande de travaux par le client
-Le client doit pouvoir remplir un formulaire détaillé avec :
-- Titre de la demande
-- Description des travaux souhaités
-- Catégorie (ex : plomberie, peinture…)
-- Adresse
-- Disponibilités souhaitées
-- Téléversement de photos (facultatif)
-
-Une fois envoyée, la demande est enregistrée et transmise à un employé. Le client reçoit une confirmation.
+## Objectif de l’EPIC  
+Permettre aux **clients** de soumettre des demandes de travaux de manière claire, précise et intuitive, et offrir aux **employés** la possibilité de les consulter, les accepter ou les refuser.  
+Ce processus initie la relation entre le client et l’employé, et doit poser les bases d’une collaboration fluide.
 
 ---
 
-### 2. Réception et affichage des demandes par les employés
-Les employés doivent disposer d’un tableau de bord listant toutes les demandes reçues, avec :
-- Nom du client
-- Date d’envoi
-- Type de travaux
-- Adresse
-- Statut de la demande (nouvelle, acceptée, refusée, etc.)
+### US 1 — Création d'une demande de travaux
+
+> **En tant que** client,  
+> **je veux** pouvoir remplir un formulaire de demande de travaux (avec titre, description, type, photos, adresse, date souhaitée),  
+> **afin de** transmettre clairement mon besoin à un employé pour qu’il puisse me proposer un devis.
+
+**Critères d’acceptation :**
+- Formulaire accessible dans l’espace personnel du client.
+- Champs obligatoires validés (ex : titre, description, adresse, catégorie).
+- Possibilité d’ajouter des photos (fichier .jpg, .png, taille max définie).
+- Enregistrement de la demande en base de données.
+- Envoi d’un email de confirmation au client.
 
 ---
 
-### 3. Acceptation ou refus d’une demande
-L’employé peut :
-- Accepter la demande, ce qui déclenche l’ouverture d’une discussion.
-- Refuser la demande, avec obligation d’ajouter un message explicatif.
+### US 2 — Réception et affichage des demandes côté employé
 
-Le client est notifié par email de la décision prise.
+> **En tant que** employé,  
+> **je veux** accéder à une liste de demandes de travaux reçues,  
+> **afin de** pouvoir consulter les détails et décider si j’accepte ou non.
+
+**Critères d’acceptation :**
+- Tableau de bord listant les demandes en attente.
+- Chaque ligne présente : nom du client, type de travaux, date, adresse, statut.
+- Possibilité de cliquer sur une demande pour voir les détails complets.
 
 ---
 
-### 4. Ouverture d’un canal de discussion après acceptation
-Une messagerie interne s’ouvre automatiquement lorsque la demande est acceptée. Elle permet au client et à l’employé d’échanger des messages liés à la demande avant l’établissement du devis.
+### US 3 — Acceptation ou refus d’une demande
+
+> **En tant que** employé,  
+> **je veux** pouvoir accepter ou refuser une demande de travaux,  
+> **afin de** gérer mes disponibilités et priorités.
+
+**Critères d’acceptation :**
+- Boutons "Accepter" ou "Refuser" présents dans la fiche de demande.
+- En cas de refus, un champ de justification est obligatoire.
+- Notification automatique envoyée au client (email ou espace personnel).
+- Mise à jour du statut de la demande dans la base de données.
 
 ---
 
-### 5. Historique des demandes côté client
-Le client peut consulter toutes ses anciennes demandes dans un espace dédié. Chaque demande affichera :
-- Son statut (en attente, acceptée, refusée, terminée)
-- La date de création
-- Les échanges réalisés (si existants)
-- Les documents ou devis associés
+### US 4 — Ouverture d’un canal de discussion
+
+> **En tant que** client ou employé,  
+> **je veux** pouvoir échanger des messages liés à une demande acceptée,  
+> **afin de** poser des questions ou clarifier des détails avant l’établissement du devis.
+
+**Critères d’acceptation :**
+- Ouverture automatique d’une messagerie interne à l’acceptation.
+- Les messages sont horodatés et liés à la demande concernée.
+- Interface simple et responsive.
+
+---
+
+### US 5 — Historique des demandes côté client
+
+> **En tant que** client,  
+> **je veux** accéder à l’historique de toutes mes demandes,  
+> **afin de** suivre leur avancement et garder une trace des travaux effectués.
+
+**Critères d’acceptation :**
+- Page "Historique" accessible depuis le menu client.
+- Chaque demande affiche : titre, statut, date, résumé.
+- Accès aux détails complets et à la discussion associée.
